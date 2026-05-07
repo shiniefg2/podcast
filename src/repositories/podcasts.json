@@ -1,0 +1,44 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": ["esporte", "programação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": ["humor"]
+  }
+    {
+    "podcastName": "7mz",
+    "episode": "dor",
+    "videoId": "010101",
+    "categories": ["historia"]
+  }
+    {
+    "podcastName": "ver e sentir",
+    "episode": "a verdade",
+    "videoId": "dqftta7",
+    "categories": ["saúde"]
+  }
+    {
+    "podcastName": "nasa",
+    "episode": "lua",
+    "videoId": "00000",
+    "categories": ["espaço"]
+  }
+]
